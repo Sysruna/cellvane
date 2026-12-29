@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sysruna-cellvane"
+version = "0.2.2"
+description = "Standalone weather, geocoding, routing, and location-audit microservice with Four-Zone data separation (KOGL/CDLA-2.0/ODbL) and MCP 2026-07-28."
+license = { text = "Apache-2.0" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+cellvane = "cellvane.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cellvane*"]
